@@ -4,6 +4,8 @@ A fast single-screen action roguelike built on the [Usagi Engine](https://usagie
 
 **Dash through enemies to *mark* them, then cash out with a slash or a chaining return-dash. Marked kills refund your dash — keep the loop spinning.**
 
+### ▶ [Play in your browser on itch.io](https://hungnguyen18.itch.io/razor)
+
 ## Play
 
 - **Z** — slash (hits marked enemies for bonus damage)
