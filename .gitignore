@@ -1,0 +1,14 @@
+export/
+.DS_Store
+*.usagi
+
+# Dev process — agent harness, intermediate artifacts, design/ideation docs
+.claude/
+_workspace/
+_workspace_dev/
+_workspace_prev_*/
+CLAUDE.md
+ART_DIRECTION.md
+ASSETS.md
+IDEAS.md
+LATHE.md

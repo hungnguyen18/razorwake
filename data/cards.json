@@ -1,0 +1,72 @@
+{
+  "jab": {
+    "id": "jab",
+    "name": "Jab",
+    "method": "strike",
+    "enemy": "grunt",
+    "rarity": "C",
+    "cost": 1,
+    "range": 1,
+    "effect": {
+      "type": "damage",
+      "amount": 2,
+      "tag": "strike"
+    }
+  },
+  "boot": {
+    "id": "boot",
+    "name": "Boot",
+    "method": "shove",
+    "enemy": "grunt",
+    "rarity": "C",
+    "cost": 1,
+    "range": 1,
+    "effect": {
+      "type": "push",
+      "amount": 2,
+      "tag": "shove"
+    }
+  },
+  "spark": {
+    "id": "spark",
+    "name": "Spark",
+    "method": "burn",
+    "enemy": "grunt",
+    "rarity": "C",
+    "cost": 1,
+    "range": 3,
+    "effect": {
+      "type": "burn",
+      "amount": 1,
+      "tag": "burn"
+    }
+  },
+  "pyre_cut": {
+    "id": "pyre_cut",
+    "name": "Pyre",
+    "method": "strike",
+    "enemy": "pyro",
+    "rarity": "U",
+    "cost": 1,
+    "range": 1,
+    "effect": {
+      "type": "damage",
+      "amount": 3,
+      "tag": "strike"
+    }
+  },
+  "backdraft": {
+    "id": "backdraft",
+    "name": "Back",
+    "method": "burn",
+    "enemy": "pyro",
+    "rarity": "R",
+    "cost": 2,
+    "range": 3,
+    "effect": {
+      "type": "burn",
+      "amount": 2,
+      "tag": "burn"
+    }
+  }
+}

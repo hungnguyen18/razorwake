@@ -1,0 +1,16 @@
+{
+  "grunt": {
+    "id": "grunt",
+    "name": "Grunt",
+    "glyph": "G",
+    "hp": 3,
+    "telegraph": "step_slash"
+  },
+  "pyro": {
+    "id": "pyro",
+    "name": "Pyro",
+    "glyph": "Y",
+    "hp": 2,
+    "telegraph": "firebolt"
+  }
+}

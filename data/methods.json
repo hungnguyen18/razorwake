@@ -1,0 +1,20 @@
+{
+  "strike": {
+    "id": "strike",
+    "name": "STRIKE",
+    "glyph": "sword",
+    "color": 9
+  },
+  "burn": {
+    "id": "burn",
+    "name": "BURN",
+    "glyph": "flame",
+    "color": 10
+  },
+  "shove": {
+    "id": "shove",
+    "name": "SHOVE",
+    "glyph": "arrow",
+    "color": 12
+  }
+}

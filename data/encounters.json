@@ -1,0 +1,22 @@
+{
+  "t1_two_methods": {
+    "id": "t1_two_methods",
+    "name": "Two Methods",
+    "grid": [
+      "........",
+      "........",
+      "...##...",
+      "...##...",
+      "....G#..",
+      ".P...Y..",
+      "..G.....",
+      "........"
+    ],
+    "enemies": [
+      { "id": "e1", "type": "grunt", "x": 5, "y": 5, "hp": 3 },
+      { "id": "e2", "type": "grunt", "x": 3, "y": 7, "hp": 3 },
+      { "id": "e3", "type": "pyro", "x": 6, "y": 6, "hp": 2 }
+    ],
+    "starter_deck": ["jab", "boot", "spark"]
+  }
+}

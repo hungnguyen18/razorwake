@@ -1,0 +1,22 @@
+{
+  "player": 1,
+  "chaser": 2,
+  "charger": 3,
+  "shooter": 4,
+  "chaser_elite": 5,
+  "charger_elite": 6,
+  "shooter_elite": 7,
+  "bullet": 8,
+  "pickup_momentum": 9,
+  "mark_ring": 10,
+  "player_alt": 11,
+
+  "icon_blood_zip": 17,
+  "icon_wide_arc": 18,
+  "icon_quick_sheath": 19,
+  "icon_crosscut": 20,
+  "icon_long_wake": 21,
+  "icon_split_wake": 22,
+  "icon_momentum_hook": 23,
+  "icon_guard_spark": 24
+}
