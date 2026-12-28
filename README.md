@@ -49,6 +49,8 @@ The sprite index contract lives in `data/razorwake_sprites.json`.
 - `tools/generate_razorwake_atlas.py` — atlas generator
 - `data/` — sprite index + tuning data
 - `USAGI.md`, `meta/usagi.lua` — engine docs + LSP stubs
+- `prototype/` — browser prototype of the next direction (open `prototype/index.html`; check with `node prototype/check.js`)
+- `docs/LOG.md` — development log: decisions, open bugs, picture licences
 
 ## Audio
 
